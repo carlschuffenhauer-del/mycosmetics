@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "mycosmetics",
+  "version": "1.0.0",
+  "name": "My Cosmetics",
+  "environment": "client",
+  "entrypoints": { "client": ["mycosmetics.CosmeticsMod"] },
+  "depends": { "minecraft": "26.3", "fabricloader": ">=0.20.1", "fabric-api": "*", "java": ">=25" }
+}
